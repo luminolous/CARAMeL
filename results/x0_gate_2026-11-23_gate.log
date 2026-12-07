@@ -1,0 +1,239 @@
+﻿starting D:\research\team\Monitoring Runtime AI Agent\CARAMeL-main\results\x0_gate\2026-11-23_gate (72 folds)
+[model] P1:claude-4-5-haiku-high: 104.3 s, rss 1.11 GB, 1/72 folds done, timing {'text_s': 24.7, 'success_s': 4.3, 'cost_s': 13.7, 'stack_s': 60.9, 'baselines_s': 0.0, 'total_s': 103.7}
+[model] P1:claude-4-5-opus-high: 95.8 s, rss 1.02 GB, 2/72 folds done, timing {'text_s': 23.1, 'success_s': 3.2, 'cost_s': 12.8, 'stack_s': 56.2, 'baselines_s': 0.0, 'total_s': 95.4}
+[model] P1:claude-4-5-sonnet-high: 142.4 s, rss 0.53 GB, 3/72 folds done, timing {'text_s': 23.0, 'success_s': 5.1, 'cost_s': 12.7, 'stack_s': 100.9, 'baselines_s': 0.0, 'total_s': 141.9}
+[model] P1:claude-4-6-opus: 181.9 s, rss 0.76 GB, 4/72 folds done, timing {'text_s': 53.8, 'success_s': 11.1, 'cost_s': 49.3, 'stack_s': 66.2, 'baselines_s': 0.0, 'total_s': 180.5}
+[model] P1:deepseek-3-2-high: 117.2 s, rss 0.55 GB, 5/72 folds done, timing {'text_s': 23.4, 'success_s': 3.0, 'cost_s': 17.5, 'stack_s': 72.6, 'baselines_s': 0.0, 'total_s': 116.6}
+[model] P1:gemini-3-flash-high: 103.7 s, rss 0.51 GB, 6/72 folds done, timing {'text_s': 25.1, 'success_s': 3.4, 'cost_s': 13.1, 'stack_s': 61.2, 'baselines_s': 0.0, 'total_s': 102.9}
+[model] P1:gemini-3-pro-high: 101.1 s, rss 0.8 GB, 7/72 folds done, timing {'text_s': 23.7, 'success_s': 3.0, 'cost_s': 13.9, 'stack_s': 59.8, 'baselines_s': 0.0, 'total_s': 100.4}
+[model] P1:glm-5-high: 105.9 s, rss 0.99 GB, 8/72 folds done, timing {'text_s': 24.8, 'success_s': 3.4, 'cost_s': 13.7, 'stack_s': 63.5, 'baselines_s': 0.0, 'total_s': 105.4}
+[model] P1:gpt-5-2-high: 105.3 s, rss 0.87 GB, 9/72 folds done, timing {'text_s': 23.5, 'success_s': 4.7, 'cost_s': 14.0, 'stack_s': 62.4, 'baselines_s': 0.0, 'total_s': 104.8}
+[model] P1:gpt-5-mini: 100.8 s, rss 0.89 GB, 10/72 folds done, timing {'text_s': 23.0, 'success_s': 3.6, 'cost_s': 13.8, 'stack_s': 59.7, 'baselines_s': 0.0, 'total_s': 100.3}
+[model] P1:kimi-k2-5-high: 90.7 s, rss 1.03 GB, 11/72 folds done, timing {'text_s': 23.1, 'success_s': 3.4, 'cost_s': 11.7, 'stack_s': 52.0, 'baselines_s': 0.0, 'total_s': 90.2}
+[model] P1:minimax-2-5-high: 92.8 s, rss 1.08 GB, 12/72 folds done, timing {'text_s': 22.7, 'success_s': 3.6, 'cost_s': 11.7, 'stack_s': 54.2, 'baselines_s': 0.0, 'total_s': 92.3}
+[model] P2:claude-4-5-haiku-high:t0: 72.1 s, rss 1.03 GB, 13/72 folds done, timing {'text_s': 19.0, 'success_s': 2.3, 'cost_s': 9.3, 'stack_s': 41.1, 'baselines_s': 0.0, 'total_s': 71.8}
+[model] P2:claude-4-5-haiku-high:t1: 73.9 s, rss 1.04 GB, 14/72 folds done, timing {'text_s': 19.1, 'success_s': 2.1, 'cost_s': 10.6, 'stack_s': 41.6, 'baselines_s': 0.0, 'total_s': 73.5}
+[model] P2:claude-4-5-haiku-high:t2: 73.5 s, rss 1.06 GB, 15/72 folds done, timing {'text_s': 19.5, 'success_s': 2.3, 'cost_s': 8.2, 'stack_s': 43.0, 'baselines_s': 0.0, 'total_s': 73.1}
+[model] P2:claude-4-5-haiku-high:t3: 192.5 s, rss 0.86 GB, 16/72 folds done, timing {'text_s': 37.6, 'success_s': 5.8, 'cost_s': 27.8, 'stack_s': 120.8, 'baselines_s': 0.0, 'total_s': 192.1}
+[model] P2:claude-4-5-haiku-high:t4: 175.4 s, rss 0.53 GB, 17/72 folds done, timing {'text_s': 40.9, 'success_s': 5.6, 'cost_s': 13.4, 'stack_s': 114.6, 'baselines_s': 0.0, 'total_s': 174.7}
+[model] P2:claude-4-5-opus-high:t0: 111.4 s, rss 0.88 GB, 18/72 folds done, timing {'text_s': 35.6, 'success_s': 5.1, 'cost_s': 15.7, 'stack_s': 54.3, 'baselines_s': 0.0, 'total_s': 110.8}
+[model] P2:claude-4-5-opus-high:t1: 92.6 s, rss 0.76 GB, 19/72 folds done, timing {'text_s': 24.4, 'success_s': 2.9, 'cost_s': 13.7, 'stack_s': 51.1, 'baselines_s': 0.0, 'total_s': 92.2}
+[model] P2:claude-4-5-opus-high:t2: 79.4 s, rss 0.77 GB, 20/72 folds done, timing {'text_s': 19.3, 'success_s': 3.2, 'cost_s': 10.7, 'stack_s': 45.7, 'baselines_s': 0.0, 'total_s': 79.0}
+[model] P2:claude-4-5-opus-high:t3: 78.8 s, rss 0.96 GB, 21/72 folds done, timing {'text_s': 18.9, 'success_s': 2.1, 'cost_s': 9.9, 'stack_s': 47.4, 'baselines_s': 0.0, 'total_s': 78.4}
+[model] P2:claude-4-5-opus-high:t4: 81.4 s, rss 0.8 GB, 22/72 folds done, timing {'text_s': 19.3, 'success_s': 2.4, 'cost_s': 10.1, 'stack_s': 49.1, 'baselines_s': 0.0, 'total_s': 81.0}
+[model] P2:claude-4-5-sonnet-high:t0: 74.6 s, rss 0.95 GB, 23/72 folds done, timing {'text_s': 19.0, 'success_s': 2.2, 'cost_s': 10.3, 'stack_s': 42.6, 'baselines_s': 0.0, 'total_s': 74.2}
+[model] P2:claude-4-5-sonnet-high:t1: 71.3 s, rss 1.0 GB, 24/72 folds done, timing {'text_s': 19.0, 'success_s': 2.3, 'cost_s': 8.5, 'stack_s': 40.9, 'baselines_s': 0.0, 'total_s': 70.9}
+[model] P2:claude-4-5-sonnet-high:t2: 71.3 s, rss 1.0 GB, 25/72 folds done, timing {'text_s': 18.7, 'success_s': 2.0, 'cost_s': 8.5, 'stack_s': 41.8, 'baselines_s': 0.0, 'total_s': 71.0}
+[model] P2:claude-4-5-sonnet-high:t3: 71.4 s, rss 0.84 GB, 26/72 folds done, timing {'text_s': 18.5, 'success_s': 1.9, 'cost_s': 6.9, 'stack_s': 43.8, 'baselines_s': 0.0, 'total_s': 71.0}
+[model] P2:claude-4-5-sonnet-high:t4: 75.5 s, rss 1.01 GB, 27/72 folds done, timing {'text_s': 18.7, 'success_s': 2.1, 'cost_s': 8.3, 'stack_s': 45.8, 'baselines_s': 0.0, 'total_s': 75.1}
+[model] P2:claude-4-6-opus:t0: 70.4 s, rss 1.0 GB, 28/72 folds done, timing {'text_s': 19.6, 'success_s': 2.4, 'cost_s': 8.4, 'stack_s': 39.6, 'baselines_s': 0.0, 'total_s': 70.0}
+[model] P2:claude-4-6-opus:t1: 72.9 s, rss 1.03 GB, 29/72 folds done, timing {'text_s': 19.9, 'success_s': 2.3, 'cost_s': 10.3, 'stack_s': 39.8, 'baselines_s': 0.0, 'total_s': 72.5}
+[model] P2:claude-4-6-opus:t2: 113.6 s, rss 1.01 GB, 30/72 folds done, timing {'text_s': 19.6, 'success_s': 2.8, 'cost_s': 9.2, 'stack_s': 81.6, 'baselines_s': 0.0, 'total_s': 113.2}
+[model] P2:claude-4-6-opus:t3: 90.1 s, rss 1.0 GB, 31/72 folds done, timing {'text_s': 24.7, 'success_s': 2.5, 'cost_s': 10.0, 'stack_s': 52.5, 'baselines_s': 0.0, 'total_s': 89.7}
+[model] P2:claude-4-6-opus:t4: 77.6 s, rss 1.0 GB, 32/72 folds done, timing {'text_s': 19.7, 'success_s': 2.5, 'cost_s': 10.5, 'stack_s': 44.6, 'baselines_s': 0.0, 'total_s': 77.3}
+[model] P2:deepseek-3-2-high:t0: 80.2 s, rss 0.98 GB, 33/72 folds done, timing {'text_s': 19.1, 'success_s': 2.4, 'cost_s': 10.1, 'stack_s': 48.3, 'baselines_s': 0.0, 'total_s': 79.9}
+resuming D:\research\team\Monitoring Runtime AI Agent\CARAMeL-main\results\x0_gate\2026-11-23_gate (72 folds)
+[model] resume: 33 folds already done, 39 to run
+[model] P2:deepseek-3-2-high:t1: 92.6 s, rss 0.37 GB, 34/72 folds done, timing {'text_s': 20.8, 'success_s': 2.8, 'cost_s': 11.6, 'stack_s': 56.5, 'baselines_s': 0.0, 'total_s': 91.9}
+[model] P2:deepseek-3-2-high:t2: 87.3 s, rss 0.88 GB, 35/72 folds done, timing {'text_s': 19.9, 'success_s': 2.8, 'cost_s': 10.4, 'stack_s': 53.6, 'baselines_s': 0.0, 'total_s': 86.8}
+[model] P2:deepseek-3-2-high:t3: 97.2 s, rss 0.88 GB, 36/72 folds done, timing {'text_s': 19.5, 'success_s': 3.0, 'cost_s': 12.8, 'stack_s': 61.4, 'baselines_s': 0.0, 'total_s': 96.8}
+[model] P2:deepseek-3-2-high:t4: 80.0 s, rss 0.96 GB, 37/72 folds done, timing {'text_s': 20.6, 'success_s': 2.8, 'cost_s': 9.1, 'stack_s': 47.1, 'baselines_s': 0.0, 'total_s': 79.6}
+[model] P2:gemini-3-flash-high:t0: 80.6 s, rss 0.83 GB, 38/72 folds done, timing {'text_s': 20.1, 'success_s': 2.5, 'cost_s': 9.3, 'stack_s': 48.2, 'baselines_s': 0.0, 'total_s': 80.2}
+[model] P2:gemini-3-flash-high:t1: 85.9 s, rss 1.03 GB, 39/72 folds done, timing {'text_s': 19.7, 'success_s': 2.9, 'cost_s': 14.8, 'stack_s': 48.0, 'baselines_s': 0.0, 'total_s': 85.5}
+[model] P2:gemini-3-flash-high:t2: 75.6 s, rss 0.85 GB, 40/72 folds done, timing {'text_s': 21.5, 'success_s': 3.1, 'cost_s': 8.3, 'stack_s': 42.1, 'baselines_s': 0.0, 'total_s': 75.1}
+[model] P2:gemini-3-flash-high:t3: 82.7 s, rss 0.86 GB, 41/72 folds done, timing {'text_s': 20.2, 'success_s': 2.9, 'cost_s': 9.8, 'stack_s': 49.3, 'baselines_s': 0.0, 'total_s': 82.3}
+[model] P2:gemini-3-flash-high:t4: 81.4 s, rss 1.04 GB, 42/72 folds done, timing {'text_s': 20.0, 'success_s': 3.3, 'cost_s': 12.3, 'stack_s': 45.3, 'baselines_s': 0.0, 'total_s': 80.9}
+[model] P2:gemini-3-pro-high:t0: 85.2 s, rss 1.06 GB, 43/72 folds done, timing {'text_s': 20.4, 'success_s': 3.0, 'cost_s': 10.9, 'stack_s': 50.5, 'baselines_s': 0.0, 'total_s': 84.8}
+[model] P2:gemini-3-pro-high:t1: 101.2 s, rss 0.88 GB, 44/72 folds done, timing {'text_s': 20.2, 'success_s': 2.4, 'cost_s': 14.3, 'stack_s': 63.9, 'baselines_s': 0.0, 'total_s': 100.8}
+[model] P2:gemini-3-pro-high:t2: 95.7 s, rss 1.07 GB, 45/72 folds done, timing {'text_s': 20.6, 'success_s': 2.8, 'cost_s': 11.9, 'stack_s': 59.9, 'baselines_s': 0.0, 'total_s': 95.3}
+[model] P2:gemini-3-pro-high:t3: 95.4 s, rss 0.82 GB, 46/72 folds done, timing {'text_s': 20.2, 'success_s': 3.3, 'cost_s': 13.8, 'stack_s': 57.6, 'baselines_s': 0.0, 'total_s': 95.0}
+[model] P2:gemini-3-pro-high:t4: 93.6 s, rss 0.85 GB, 47/72 folds done, timing {'text_s': 20.7, 'success_s': 3.3, 'cost_s': 12.3, 'stack_s': 56.8, 'baselines_s': 0.0, 'total_s': 93.1}
+[model] P2:glm-5-high:t0: 80.8 s, rss 1.05 GB, 48/72 folds done, timing {'text_s': 19.4, 'success_s': 3.5, 'cost_s': 12.1, 'stack_s': 45.2, 'baselines_s': 0.0, 'total_s': 80.3}
+[model] P2:glm-5-high:t1: 88.7 s, rss 1.05 GB, 49/72 folds done, timing {'text_s': 19.7, 'success_s': 2.7, 'cost_s': 17.9, 'stack_s': 47.9, 'baselines_s': 0.0, 'total_s': 88.3}
+[model] P2:glm-5-high:t2: 88.0 s, rss 0.97 GB, 50/72 folds done, timing {'text_s': 19.4, 'success_s': 3.0, 'cost_s': 10.2, 'stack_s': 55.0, 'baselines_s': 0.0, 'total_s': 87.6}
+[model] P2:glm-5-high:t3: 77.3 s, rss 0.8 GB, 51/72 folds done, timing {'text_s': 19.2, 'success_s': 2.3, 'cost_s': 9.4, 'stack_s': 45.8, 'baselines_s': 0.0, 'total_s': 76.9}
+[model] P2:glm-5-high:t4: 79.2 s, rss 0.83 GB, 52/72 folds done, timing {'text_s': 19.4, 'success_s': 2.7, 'cost_s': 8.6, 'stack_s': 48.1, 'baselines_s': 0.0, 'total_s': 78.8}
+[model] P2:gpt-5-2-high:t0: 87.0 s, rss 0.85 GB, 53/72 folds done, timing {'text_s': 19.8, 'success_s': 3.5, 'cost_s': 9.7, 'stack_s': 53.5, 'baselines_s': 0.0, 'total_s': 86.5}
+[model] P2:gpt-5-2-high:t1: 88.7 s, rss 1.04 GB, 54/72 folds done, timing {'text_s': 19.8, 'success_s': 2.8, 'cost_s': 12.6, 'stack_s': 52.9, 'baselines_s': 0.0, 'total_s': 88.2}
+[model] P2:gpt-5-2-high:t2: 75.7 s, rss 0.84 GB, 55/72 folds done, timing {'text_s': 19.9, 'success_s': 2.3, 'cost_s': 9.5, 'stack_s': 43.5, 'baselines_s': 0.0, 'total_s': 75.3}
+[model] P2:gpt-5-2-high:t3: 81.5 s, rss 1.05 GB, 56/72 folds done, timing {'text_s': 19.8, 'success_s': 3.4, 'cost_s': 9.6, 'stack_s': 48.3, 'baselines_s': 0.0, 'total_s': 81.2}
+[model] P2:gpt-5-2-high:t4: 83.9 s, rss 1.05 GB, 57/72 folds done, timing {'text_s': 19.7, 'success_s': 3.3, 'cost_s': 9.8, 'stack_s': 50.7, 'baselines_s': 0.0, 'total_s': 83.5}
+[model] P2:gpt-5-mini:t0: 76.9 s, rss 1.05 GB, 58/72 folds done, timing {'text_s': 20.0, 'success_s': 3.3, 'cost_s': 9.5, 'stack_s': 43.6, 'baselines_s': 0.0, 'total_s': 76.5}
+[model] P2:gpt-5-mini:t1: 86.4 s, rss 1.08 GB, 59/72 folds done, timing {'text_s': 20.1, 'success_s': 2.3, 'cost_s': 12.8, 'stack_s': 50.6, 'baselines_s': 0.0, 'total_s': 85.9}
+[model] P2:gpt-5-mini:t2: 77.8 s, rss 0.88 GB, 60/72 folds done, timing {'text_s': 20.6, 'success_s': 2.5, 'cost_s': 11.2, 'stack_s': 43.0, 'baselines_s': 0.0, 'total_s': 77.4}
+[model] P2:gpt-5-mini:t3: 81.7 s, rss 0.88 GB, 61/72 folds done, timing {'text_s': 19.7, 'success_s': 2.8, 'cost_s': 10.9, 'stack_s': 47.8, 'baselines_s': 0.0, 'total_s': 81.2}
+[model] P2:gpt-5-mini:t4: 85.4 s, rss 1.07 GB, 62/72 folds done, timing {'text_s': 20.0, 'success_s': 3.0, 'cost_s': 10.3, 'stack_s': 51.5, 'baselines_s': 0.0, 'total_s': 84.9}
+[model] P2:kimi-k2-5-high:t0: 83.7 s, rss 1.06 GB, 63/72 folds done, timing {'text_s': 19.7, 'success_s': 2.4, 'cost_s': 11.1, 'stack_s': 50.2, 'baselines_s': 0.0, 'total_s': 83.4}
+[model] P2:kimi-k2-5-high:t1: 79.5 s, rss 0.51 GB, 64/72 folds done, timing {'text_s': 20.0, 'success_s': 2.9, 'cost_s': 10.1, 'stack_s': 46.1, 'baselines_s': 0.0, 'total_s': 79.1}
+[model] P2:kimi-k2-5-high:t2: 75.8 s, rss 0.91 GB, 65/72 folds done, timing {'text_s': 19.9, 'success_s': 2.4, 'cost_s': 9.8, 'stack_s': 43.2, 'baselines_s': 0.0, 'total_s': 75.4}
+[model] P2:kimi-k2-5-high:t3: 74.8 s, rss 0.94 GB, 66/72 folds done, timing {'text_s': 19.5, 'success_s': 2.2, 'cost_s': 8.6, 'stack_s': 44.0, 'baselines_s': 0.0, 'total_s': 74.4}
+[model] P2:kimi-k2-5-high:t4: 75.7 s, rss 0.96 GB, 67/72 folds done, timing {'text_s': 19.8, 'success_s': 2.2, 'cost_s': 7.8, 'stack_s': 45.5, 'baselines_s': 0.0, 'total_s': 75.4}
+[model] P2:minimax-2-5-high:t0: 80.9 s, rss 0.85 GB, 68/72 folds done, timing {'text_s': 19.7, 'success_s': 2.5, 'cost_s': 9.8, 'stack_s': 48.4, 'baselines_s': 0.0, 'total_s': 80.5}
+[model] P2:minimax-2-5-high:t1: 76.8 s, rss 0.93 GB, 69/72 folds done, timing {'text_s': 19.8, 'success_s': 2.2, 'cost_s': 10.9, 'stack_s': 43.4, 'baselines_s': 0.0, 'total_s': 76.4}
+[model] P2:minimax-2-5-high:t2: 74.3 s, rss 0.96 GB, 70/72 folds done, timing {'text_s': 19.8, 'success_s': 2.3, 'cost_s': 9.0, 'stack_s': 42.8, 'baselines_s': 0.0, 'total_s': 73.9}
+[model] P2:minimax-2-5-high:t3: 71.1 s, rss 0.78 GB, 71/72 folds done, timing {'text_s': 19.5, 'success_s': 2.1, 'cost_s': 9.2, 'stack_s': 39.9, 'baselines_s': 0.0, 'total_s': 70.7}
+[model] P2:minimax-2-5-high:t4: 83.2 s, rss 0.7 GB, 72/72 folds done, timing {'text_s': 19.6, 'success_s': 2.3, 'cost_s': 8.9, 'stack_s': 52.0, 'baselines_s': 0.0, 'total_s': 82.8}
+# Gerbang E0 — `2026-11-23_gate`
+
+Dibuat dari `metrics.csv`, `per_agent.csv` dan `outcomes.parquet` run ini (`experiments/x0_gate.py`). Savings dalam % token (poin persen untuk selisih). Recall = fraksi run uji sukses yang tidak dihentikan, CI Clopper–Pearson 95%. Kalibrasi stratified per agent (EK9), k_min = 3. Head: SuccessHead, StackedSuccessHead, CostHead H2. Keputusan EK3–EK5, EK9–EK12, EK14, EK16 berstatus USULAN; penyesuaian EK10 untuk Success Head dikonfirmasi user (2026-11-23).
+
+Run uji yang dievaluasi (usable Success Head): P1 5,088, P2 5,983. Run uji tidak berlabel/infra dikeluarkan (lihat `manifest.json`, `n_test_runs_unusable`; run tanpa step tidak punya baris prediksi).
+
+## Savings@ρ* dan recall empiris
+
+| Skema | ρ* | Aturan | Savings (%) | CI bootstrap | Recall | CI recall |
+|---|---|---|---|---|---|---|
+| P1 | 0.90 | (a) threshold | 33.9 | [29.1, 38.8] | 0.933 | [0.924, 0.941] |
+| P1 | 0.90 | (b) threshold + stacking | 33.3 | [28.6, 38.1] | 0.930 | [0.921, 0.938] |
+| P1 | 0.90 | O-cost | 41.7 | [37.8, 45.4] | 0.934 | [0.926, 0.942] |
+| P1 | 0.90 | O-outcome | 40.4 | [36.0, 44.5] | 1.000 | [0.999, 1.000] |
+| P1 | 0.90 | Budget cap (step) | 15.1 | [13.2, 17.1] | 0.922 | [0.912, 0.930] |
+| P1 | 0.90 | Budget cap (token) | 13.5 | [11.6, 15.3] | 0.937 | [0.928, 0.944] |
+| P1 | 0.95 | (a) threshold | 29.4 | [24.8, 34.1] | 0.950 | [0.943, 0.957] |
+| P1 | 0.95 | (b) threshold + stacking | 30.2 | [25.4, 34.9] | 0.946 | [0.938, 0.953] |
+| P1 | 0.95 | O-cost | 31.7 | [27.7, 35.3] | 0.965 | [0.958, 0.971] |
+| P1 | 0.95 | O-outcome | 40.4 | [36.0, 44.5] | 1.000 | [0.999, 1.000] |
+| P1 | 0.95 | Budget cap (step) | 8.3 | [6.8, 9.8] | 0.966 | [0.959, 0.971] |
+| P1 | 0.95 | Budget cap (token) | 7.8 | [6.2, 9.4] | 0.972 | [0.966, 0.977] |
+| P2 | 0.90 | (a) threshold | 10.9 | [8.9, 13.0] | 0.897 | [0.887, 0.906] |
+| P2 | 0.90 | (b) threshold + stacking | 9.6 | [7.5, 11.9] | 0.905 | [0.896, 0.914] |
+| P2 | 0.90 | O-cost | 49.6 | [46.3, 52.6] | 0.878 | [0.868, 0.888] |
+| P2 | 0.90 | O-outcome | 40.4 | [36.1, 44.7] | 1.000 | [0.999, 1.000] |
+| P2 | 0.90 | Budget cap (step) | 20.3 | [18.4, 22.4] | 0.882 | [0.872, 0.891] |
+| P2 | 0.90 | Budget cap (token) | 21.6 | [19.5, 23.8] | 0.879 | [0.869, 0.889] |
+| P2 | 0.95 | (a) threshold | 6.2 | [4.7, 7.9] | 0.944 | [0.936, 0.950] |
+| P2 | 0.95 | (b) threshold + stacking | 5.6 | [3.8, 7.5] | 0.949 | [0.942, 0.955] |
+| P2 | 0.95 | O-cost | 37.5 | [34.1, 40.8] | 0.930 | [0.922, 0.937] |
+| P2 | 0.95 | O-outcome | 40.4 | [36.1, 44.7] | 1.000 | [0.999, 1.000] |
+| P2 | 0.95 | Budget cap (step) | 14.0 | [12.3, 15.8] | 0.933 | [0.925, 0.940] |
+| P2 | 0.95 | Budget cap (token) | 15.0 | [13.1, 17.0] | 0.927 | [0.919, 0.935] |
+
+## Δ = Savings(O-cost) − Savings(b)
+
+| Skema | ρ* | Δ (pp) | CI 95% bootstrap (pp) | b − a (pp) | CI (pp) |
+|---|---|---|---|---|---|
+| P1 | 0.90 | 8.5 | [4.8, 11.9] | -0.7 | [-1.9, 0.5] |
+| P1 | 0.95 | 1.5 | [-2.0, 4.9] | 0.8 | [-0.2, 1.8] |
+| P2 | 0.90 | 39.9 | [36.2, 43.7] | -1.3 | [-2.8, 0.6] |
+| P2 | 0.95 | 31.9 | [28.2, 35.4] | -0.6 | [-1.7, 0.7] |
+
+**Keputusan menurut EK12 (P2, ρ* = 0,90):** Δ = 39.9 pp [36.2, 43.7] → LANJUT ke X2/X1 (Δ ≥ 3 pp). EK12 berstatus USULAN; keputusan akhir di tangan user.
+
+## Per agent, P2, ρ* = 0,90
+
+| Agent | (a) savings / recall | (b) savings / recall | O-cost savings / recall | n run | n sukses |
+|---|---|---|---|---|---|
+| claude-4-5-haiku-high | 13.3 / 0.860 | 13.9 / 0.869 | 59.2 / 0.794 | 500 | 335 |
+| claude-4-5-opus-high | 11.2 / 0.898 | 10.9 / 0.888 | 23.4 / 0.977 | 500 | 384 |
+| claude-4-5-sonnet-high | 7.2 / 0.924 | 8.9 / 0.902 | 23.4 / 0.955 | 498 | 356 |
+| claude-4-6-opus | 9.0 / 0.939 | 9.9 / 0.913 | 28.1 / 0.979 | 500 | 378 |
+| deepseek-3-2-high | 11.1 / 0.869 | 8.8 / 0.911 | 75.3 / 0.586 | 500 | 350 |
+| gemini-3-flash-high | 12.3 / 0.868 | 9.8 / 0.889 | 52.2 / 0.760 | 496 | 379 |
+| gemini-3-pro-high | 11.2 / 0.878 | 7.2 / 0.912 | 49.3 / 0.839 | 489 | 353 |
+| glm-5-high | 9.7 / 0.915 | 8.5 / 0.915 | 58.1 / 0.841 | 500 | 364 |
+| gpt-5-2-high | 10.6 / 0.890 | 9.0 / 0.923 | 24.0 / 0.978 | 500 | 364 |
+| gpt-5-mini | 10.5 / 0.922 | 10.7 / 0.918 | 3.5 / 1.000 | 500 | 281 |
+| kimi-k2-5-high | 8.7 / 0.918 | 9.6 / 0.921 | 33.3 / 0.946 | 500 | 354 |
+| minimax-2-5-high | 11.9 / 0.881 | 9.5 / 0.902 | 51.3 / 0.892 | 500 | 379 |
+
+Rata-rata makro per agent (savings, %, ρ* = 0,90): P1 (a) threshold 34.2; P1 (b) threshold + stacking 33.2; P1 O-cost 33.7; P2 (a) threshold 10.6; P2 (b) threshold + stacking 9.7; P2 O-cost 40.1
+
+## Diagnostik (bukan hasil deployable)
+
+Matched-recall savings: θ dipilih di test (satu θ untuk semua fold dalam skema) sehingga recall uji ≥ ρ*.
+
+| Skema | ρ* | (a) | (b) | O-cost |
+|---|---|---|---|---|
+| P1 | 0.90 | 38.2 | 37.4 | 49.8 |
+| P1 | 0.95 | 28.7 | 29.2 | 37.7 |
+| P2 | 0.90 | 9.8 | 10.6 | 45.0 |
+| P2 | 0.95 | 5.3 | 5.3 | 31.8 |
+
+| Skema | Item | Metrik | Nilai |
+|---|---|---|---|
+| P1 | p | auroc@0.25 | 0.885 |
+| P1 | p | auroc@0.5 | 0.889 |
+| P1 | p | auroc@0.75 | 0.884 |
+| P1 | p_stack | auroc@0.25 | 0.879 |
+| P1 | p_stack | auroc@0.5 | 0.882 |
+| P1 | p_stack | auroc@0.75 | 0.875 |
+| P1 | c_hat | mae_tok | 734,521 |
+| P1 | c_hat | bias_tok | -384,633 |
+| P1 | a | ausc | 0.350 |
+| P1 | b | ausc | 0.344 |
+| P1 | ocost | ausc | 0.464 |
+| P1 | budget_step | ausc | 0.169 |
+| P1 | budget_token | ausc | 0.175 |
+| P2 | p | auroc@0.25 | 0.490 |
+| P2 | p | auroc@0.5 | 0.501 |
+| P2 | p | auroc@0.75 | 0.505 |
+| P2 | p_stack | auroc@0.25 | 0.488 |
+| P2 | p_stack | auroc@0.5 | 0.494 |
+| P2 | p_stack | auroc@0.75 | 0.495 |
+| P2 | c_hat | mae_tok | 832,841 |
+| P2 | c_hat | bias_tok | -555,570 |
+| P2 | a | ausc | 0.102 |
+| P2 | b | ausc | 0.104 |
+| P2 | ocost | ausc | 0.419 |
+| P2 | budget_step | ausc | 0.173 |
+| P2 | budget_token | ausc | 0.179 |
+
+## Recall jauh dari target (selisih > 3 pp)
+
+- Pooled P1 (a) threshold ρ*=0.90: recall 0.933
+- Pooled P1 (b) threshold + stacking ρ*=0.90: recall 0.930
+- Pooled P1 Budget cap (token) ρ*=0.90: recall 0.937
+- Pooled P1 O-cost ρ*=0.90: recall 0.934
+- Per agent P1 gemini-3-flash-high (a) threshold ρ*=0.90: recall 0.870 (n sukses 323)
+- Per agent P1 gemini-3-flash-high (a) threshold ρ*=0.95: recall 0.913 (n sukses 323)
+- Per agent P1 minimax-2-5-high (a) threshold ρ*=0.95: recall 0.913 (n sukses 321)
+- Per agent P1 gemini-3-flash-high (b) threshold + stacking ρ*=0.90: recall 0.820 (n sukses 323)
+- Per agent P1 gemini-3-flash-high (b) threshold + stacking ρ*=0.95: recall 0.848 (n sukses 323)
+- Per agent P1 minimax-2-5-high (b) threshold + stacking ρ*=0.95: recall 0.916 (n sukses 321)
+- Per agent P1 deepseek-3-2-high Budget cap (step) ρ*=0.90: recall 0.590 (n sukses 295)
+- Per agent P1 glm-5-high Budget cap (step) ρ*=0.90: recall 0.808 (n sukses 307)
+- Per agent P1 deepseek-3-2-high Budget cap (step) ρ*=0.95: recall 0.807 (n sukses 295)
+- Per agent P1 glm-5-high Budget cap (step) ρ*=0.95: recall 0.896 (n sukses 307)
+- Per agent P1 deepseek-3-2-high Budget cap (token) ρ*=0.90: recall 0.739 (n sukses 295)
+- Per agent P1 deepseek-3-2-high Budget cap (token) ρ*=0.95: recall 0.895 (n sukses 295)
+- Per agent P1 deepseek-3-2-high O-cost ρ*=0.90: recall 0.746 (n sukses 295)
+- Per agent P1 deepseek-3-2-high O-cost ρ*=0.95: recall 0.888 (n sukses 295)
+- Per agent P1 glm-5-high O-cost ρ*=0.95: recall 0.919 (n sukses 307)
+- Per agent P2 claude-4-5-haiku-high (a) threshold ρ*=0.90: recall 0.860 (n sukses 335)
+- Per agent P2 deepseek-3-2-high (a) threshold ρ*=0.90: recall 0.869 (n sukses 350)
+- Per agent P2 gemini-3-flash-high (a) threshold ρ*=0.90: recall 0.868 (n sukses 379)
+- Per agent P2 claude-4-5-haiku-high (a) threshold ρ*=0.95: recall 0.904 (n sukses 335)
+- Per agent P2 gemini-3-flash-high (a) threshold ρ*=0.95: recall 0.916 (n sukses 379)
+- Per agent P2 claude-4-5-haiku-high (b) threshold + stacking ρ*=0.90: recall 0.869 (n sukses 335)
+- Per agent P2 claude-4-5-haiku-high Budget cap (step) ρ*=0.90: recall 0.821 (n sukses 335)
+- Per agent P2 deepseek-3-2-high Budget cap (step) ρ*=0.90: recall 0.463 (n sukses 350)
+- Per agent P2 glm-5-high Budget cap (step) ρ*=0.90: recall 0.714 (n sukses 364)
+- Per agent P2 minimax-2-5-high Budget cap (step) ρ*=0.90: recall 0.850 (n sukses 379)
+- Per agent P2 deepseek-3-2-high Budget cap (step) ρ*=0.95: recall 0.634 (n sukses 350)
+- Per agent P2 glm-5-high Budget cap (step) ρ*=0.95: recall 0.849 (n sukses 364)
+- Per agent P2 minimax-2-5-high Budget cap (step) ρ*=0.95: recall 0.892 (n sukses 379)
+- Per agent P2 claude-4-5-haiku-high Budget cap (token) ρ*=0.90: recall 0.797 (n sukses 335)
+- Per agent P2 deepseek-3-2-high Budget cap (token) ρ*=0.90: recall 0.591 (n sukses 350)
+- Per agent P2 gemini-3-flash-high Budget cap (token) ρ*=0.90: recall 0.763 (n sukses 379)
+- Per agent P2 gemini-3-pro-high Budget cap (token) ρ*=0.90: recall 0.839 (n sukses 353)
+- Per agent P2 glm-5-high Budget cap (token) ρ*=0.90: recall 0.835 (n sukses 364)
+- Per agent P2 claude-4-5-haiku-high Budget cap (token) ρ*=0.95: recall 0.901 (n sukses 335)
+- Per agent P2 deepseek-3-2-high Budget cap (token) ρ*=0.95: recall 0.729 (n sukses 350)
+- Per agent P2 gemini-3-flash-high Budget cap (token) ρ*=0.95: recall 0.871 (n sukses 379)
+- Per agent P2 gemini-3-pro-high Budget cap (token) ρ*=0.95: recall 0.881 (n sukses 353)
+- Per agent P2 glm-5-high Budget cap (token) ρ*=0.95: recall 0.885 (n sukses 364)
+- Per agent P2 minimax-2-5-high Budget cap (token) ρ*=0.95: recall 0.918 (n sukses 379)
+- Per agent P2 claude-4-5-haiku-high O-cost ρ*=0.90: recall 0.794 (n sukses 335)
+- Per agent P2 deepseek-3-2-high O-cost ρ*=0.90: recall 0.586 (n sukses 350)
+- Per agent P2 gemini-3-flash-high O-cost ρ*=0.90: recall 0.760 (n sukses 379)
+- Per agent P2 gemini-3-pro-high O-cost ρ*=0.90: recall 0.839 (n sukses 353)
+- Per agent P2 glm-5-high O-cost ρ*=0.90: recall 0.841 (n sukses 364)
+- Per agent P2 claude-4-5-haiku-high O-cost ρ*=0.95: recall 0.893 (n sukses 335)
+- Per agent P2 deepseek-3-2-high O-cost ρ*=0.95: recall 0.734 (n sukses 350)
+- Per agent P2 gemini-3-flash-high O-cost ρ*=0.95: recall 0.892 (n sukses 379)
+- Per agent P2 gemini-3-pro-high O-cost ρ*=0.95: recall 0.887 (n sukses 353)
+- Per agent P2 glm-5-high O-cost ρ*=0.95: recall 0.896 (n sukses 364)
+- Per agent P2 minimax-2-5-high O-cost ρ*=0.95: recall 0.916 (n sukses 379)
+
+Dugaan penyebab ditulis di laporan task 03 (`results/LOG.md`).
+
