@@ -1,0 +1,169 @@
+experiment: x2_cost_head
+schemes:
+- P1
+- P2
+k_min: 3
+rhos:
+- 0.9
+- 0.95
+weighting: stratified
+gate_run: x0_gate/2026-11-23_gate_behcost
+heads:
+- name: H1
+  variant: H1
+  groups:
+  - beh_
+  - cost_
+- name: H2
+  variant: H2
+  groups:
+  - beh_
+  - cost_
+- name: H3
+  variant: H3
+  groups:
+  - beh_
+  - cost_
+- name: H4
+  variant: H4
+  groups:
+  - beh_
+  - cost_
+- name: B1
+  variant: B1
+  groups: []
+- name: B2
+  variant: B2
+  groups: []
+- name: B3
+  variant: B3
+  groups:
+  - cost_
+- name: H2_task
+  variant: H2
+  groups:
+  - beh_
+  - cost_
+  - task_
+- name: H3_task
+  variant: H3
+  groups:
+  - beh_
+  - cost_
+  - task_
+scales:
+- co
+- cr
+- cn
+value_rule: d
+baselines:
+- budget_token
+- budget_step
+internal_val:
+  schemes:
+  - P2
+  frac: 0.2
+select:
+  scale: co
+  rho: 0.9
+  min_agent_recall: 0.85
+  tie_pp: 0.1
+text:
+  n_features: 262144
+  n_components: 32
+  max_fit_rows: 50000
+n_boot: 1000
+save_models: false
+diagnostics: false
+lgbm:
+  num_leaves: 63
+  learning_rate: 0.05
+  min_child_samples: 100
+  feature_fraction: 0.8
+  bagging_fraction: 0.8
+  bagging_freq: 1
+  n_estimators: 2000
+  early_stopping_rounds: 100
+  val_frac: 0.1
+  tweedie_variance_power: 1.5
+  num_threads: 15
+  success_overrides:
+    num_leaves: 15
+    min_child_samples: 2000
+    feature_fraction: 0.5
+folds:
+- P1:claude-4-5-haiku-high
+- P1:claude-4-5-opus-high
+- P1:claude-4-5-sonnet-high
+- P1:claude-4-6-opus
+- P1:deepseek-3-2-high
+- P1:gemini-3-flash-high
+- P1:gemini-3-pro-high
+- P1:glm-5-high
+- P1:gpt-5-2-high
+- P1:gpt-5-mini
+- P1:kimi-k2-5-high
+- P1:minimax-2-5-high
+- P2:claude-4-5-haiku-high:t0
+- P2:claude-4-5-haiku-high:t1
+- P2:claude-4-5-haiku-high:t2
+- P2:claude-4-5-haiku-high:t3
+- P2:claude-4-5-haiku-high:t4
+- P2:claude-4-5-opus-high:t0
+- P2:claude-4-5-opus-high:t1
+- P2:claude-4-5-opus-high:t2
+- P2:claude-4-5-opus-high:t3
+- P2:claude-4-5-opus-high:t4
+- P2:claude-4-5-sonnet-high:t0
+- P2:claude-4-5-sonnet-high:t1
+- P2:claude-4-5-sonnet-high:t2
+- P2:claude-4-5-sonnet-high:t3
+- P2:claude-4-5-sonnet-high:t4
+- P2:claude-4-6-opus:t0
+- P2:claude-4-6-opus:t1
+- P2:claude-4-6-opus:t2
+- P2:claude-4-6-opus:t3
+- P2:claude-4-6-opus:t4
+- P2:deepseek-3-2-high:t0
+- P2:deepseek-3-2-high:t1
+- P2:deepseek-3-2-high:t2
+- P2:deepseek-3-2-high:t3
+- P2:deepseek-3-2-high:t4
+- P2:gemini-3-flash-high:t0
+- P2:gemini-3-flash-high:t1
+- P2:gemini-3-flash-high:t2
+- P2:gemini-3-flash-high:t3
+- P2:gemini-3-flash-high:t4
+- P2:gemini-3-pro-high:t0
+- P2:gemini-3-pro-high:t1
+- P2:gemini-3-pro-high:t2
+- P2:gemini-3-pro-high:t3
+- P2:gemini-3-pro-high:t4
+- P2:glm-5-high:t0
+- P2:glm-5-high:t1
+- P2:glm-5-high:t2
+- P2:glm-5-high:t3
+- P2:glm-5-high:t4
+- P2:gpt-5-2-high:t0
+- P2:gpt-5-2-high:t1
+- P2:gpt-5-2-high:t2
+- P2:gpt-5-2-high:t3
+- P2:gpt-5-2-high:t4
+- P2:gpt-5-mini:t0
+- P2:gpt-5-mini:t1
+- P2:gpt-5-mini:t2
+- P2:gpt-5-mini:t3
+- P2:gpt-5-mini:t4
+- P2:kimi-k2-5-high:t0
+- P2:kimi-k2-5-high:t1
+- P2:kimi-k2-5-high:t2
+- P2:kimi-k2-5-high:t3
+- P2:kimi-k2-5-high:t4
+- P2:minimax-2-5-high:t0
+- P2:minimax-2-5-high:t1
+- P2:minimax-2-5-high:t2
+- P2:minimax-2-5-high:t3
+- P2:minimax-2-5-high:t4
+source_run: 2026-11-23_x2
+refit:
+- B3
