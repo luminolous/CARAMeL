@@ -1,0 +1,13 @@
+# Dependensi langsung. Versi persis disimpan di requirements.lock.txt setelah install (task 00).
+numpy>=1.26
+pandas>=2.2
+pyarrow>=16
+scipy>=1.13
+scikit-learn>=1.5
+lightgbm>=4.3
+matplotlib>=3.8
+pyyaml>=6.0
+pytest>=8.0
+jupyter
+nbconvert
+ipykernel
