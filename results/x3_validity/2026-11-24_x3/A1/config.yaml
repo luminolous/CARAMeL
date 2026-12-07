@@ -1,0 +1,131 @@
+experiment: x3_validity/A1
+k_min: 3
+rhos:
+- 0.9
+- 0.95
+weighting: stratified
+feature_groups:
+- beh_
+drop_features: []
+heads:
+  success: true
+  stack: true
+  cost: H3
+  extra_cost: []
+  baselines: []
+stack_oof_splits: 5
+text:
+  n_features: 262144
+  n_components: 32
+  max_fit_rows: 50000
+rules:
+- a
+- b
+- c
+- d
+- ocost
+- ooutcome
+- budget_step
+- budget_token
+- rule_based
+pairs:
+- - d
+  - b
+- - b
+  - a
+- - c
+  - a
+- - ocost
+  - b
+n_boot: 1000
+save_models: false
+diagnostics: true
+folds:
+- P1:claude-4-5-haiku-high
+- P1:claude-4-5-opus-high
+- P1:claude-4-5-sonnet-high
+- P1:claude-4-6-opus
+- P1:deepseek-3-2-high
+- P1:gemini-3-flash-high
+- P1:gemini-3-pro-high
+- P1:glm-5-high
+- P1:gpt-5-2-high
+- P1:gpt-5-mini
+- P1:kimi-k2-5-high
+- P1:minimax-2-5-high
+- P2:claude-4-5-haiku-high:t0
+- P2:claude-4-5-haiku-high:t1
+- P2:claude-4-5-haiku-high:t2
+- P2:claude-4-5-haiku-high:t3
+- P2:claude-4-5-haiku-high:t4
+- P2:claude-4-5-opus-high:t0
+- P2:claude-4-5-opus-high:t1
+- P2:claude-4-5-opus-high:t2
+- P2:claude-4-5-opus-high:t3
+- P2:claude-4-5-opus-high:t4
+- P2:claude-4-5-sonnet-high:t0
+- P2:claude-4-5-sonnet-high:t1
+- P2:claude-4-5-sonnet-high:t2
+- P2:claude-4-5-sonnet-high:t3
+- P2:claude-4-5-sonnet-high:t4
+- P2:claude-4-6-opus:t0
+- P2:claude-4-6-opus:t1
+- P2:claude-4-6-opus:t2
+- P2:claude-4-6-opus:t3
+- P2:claude-4-6-opus:t4
+- P2:deepseek-3-2-high:t0
+- P2:deepseek-3-2-high:t1
+- P2:deepseek-3-2-high:t2
+- P2:deepseek-3-2-high:t3
+- P2:deepseek-3-2-high:t4
+- P2:gemini-3-flash-high:t0
+- P2:gemini-3-flash-high:t1
+- P2:gemini-3-flash-high:t2
+- P2:gemini-3-flash-high:t3
+- P2:gemini-3-flash-high:t4
+- P2:gemini-3-pro-high:t0
+- P2:gemini-3-pro-high:t1
+- P2:gemini-3-pro-high:t2
+- P2:gemini-3-pro-high:t3
+- P2:gemini-3-pro-high:t4
+- P2:glm-5-high:t0
+- P2:glm-5-high:t1
+- P2:glm-5-high:t2
+- P2:glm-5-high:t3
+- P2:glm-5-high:t4
+- P2:gpt-5-2-high:t0
+- P2:gpt-5-2-high:t1
+- P2:gpt-5-2-high:t2
+- P2:gpt-5-2-high:t3
+- P2:gpt-5-2-high:t4
+- P2:gpt-5-mini:t0
+- P2:gpt-5-mini:t1
+- P2:gpt-5-mini:t2
+- P2:gpt-5-mini:t3
+- P2:gpt-5-mini:t4
+- P2:kimi-k2-5-high:t0
+- P2:kimi-k2-5-high:t1
+- P2:kimi-k2-5-high:t2
+- P2:kimi-k2-5-high:t3
+- P2:kimi-k2-5-high:t4
+- P2:minimax-2-5-high:t0
+- P2:minimax-2-5-high:t1
+- P2:minimax-2-5-high:t2
+- P2:minimax-2-5-high:t3
+- P2:minimax-2-5-high:t4
+lgbm:
+  num_leaves: 63
+  learning_rate: 0.05
+  min_child_samples: 100
+  feature_fraction: 0.8
+  bagging_fraction: 0.8
+  bagging_freq: 1
+  n_estimators: 2000
+  early_stopping_rounds: 100
+  val_frac: 0.1
+  tweedie_variance_power: 1.5
+  num_threads: 15
+  success_overrides:
+    num_leaves: 15
+    min_child_samples: 2000
+    feature_fraction: 0.5

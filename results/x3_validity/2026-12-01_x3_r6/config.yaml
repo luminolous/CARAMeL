@@ -1,0 +1,24 @@
+experiment: x3_validity/R6
+x1_run: x1_main/2026-11-24_x1
+n_recal:
+- 10
+- 25
+rules:
+- b
+- d
+- cost_only
+pairs:
+- - d
+  - b
+- - d
+  - cost_only
+seed: 20261102
+rhos:
+- 0.9
+- 0.95
+k_min: 3
+unit: tok
+weighting: 'stratified (one agent: equal weights)'
+n_boot: 1000
+sampling: usable recal_pool runs of the test agent, permutation with default_rng(SEED)
+  per fold, sorted run_ids, first n (10 nested in 25)
