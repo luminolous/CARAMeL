@@ -1,0 +1,31 @@
+experiment: x4_deviation
+design: EK19, objective measures, no annotation
+x1_run: x1_main/2026-11-24_x1
+rules:
+- b
+- d
+- cost_only
+- budget_token
+rhos:
+- 0.9
+- 0.95
+schemes:
+- P2
+- P1
+seed: 20261102
+deviation_rules:
+  loop:
+    n: 3
+    w: 10
+  error_streak:
+    n: 3
+  no_progress:
+    n: 10
+contrib:
+  scheme: P2
+  rho: 0.9
+  models:
+  - success_stack
+  - cost_H3
+  top: 10
+tests: Mann-Whitney two-sided, Holm per scheme x rho, rank-biserial
