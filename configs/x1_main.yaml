@@ -1,0 +1,28 @@
+# X1 (task 05): main results. Cost head H3 (EK13 final), p_stack stacked on H3 out-of-fold (EK11), beh_ + cost_ (EK7).
+# All heads are fitted in this run (task 05: the gate run stacked on H2, so it is not reused).
+experiment: x1_main
+schemes: [P1, P2]
+k_min: 3
+rhos: [0.90, 0.95]
+weighting: stratified
+feature_groups: [beh_, cost_]
+heads:
+  success: true
+  stack: true
+  cost: H3
+  extra_cost: []
+  baselines: []
+stack_oof_splits: 5
+rules: [a, b, c, d, cost_only, ocost, ocost_only, ooutcome, budget_token, budget_step, rule_based]
+pairs:
+  - [d, b]               # main gain (RQ1)
+  - [d, cost_only]
+  - [c, a]
+  - [b, a]
+  - [d, budget_token]
+  - [ocost, ocost_only]
+  - [ocost, b]
+  - [ocost, d]
+n_boot: 1000
+save_models: true        # X4 (pred_contrib) and X5
+diagnostics: false       # curves are computed exactly in caramel.curves instead of the 400-point sweep

@@ -1,0 +1,23 @@
+# Task 03: gerbang E0 (experiment-plan.md, EK12). LightGBM params from configs/lgbm.yaml (copied into config.yaml).
+experiment: x0_gate
+schemes: [P1, P2]
+k_min: 3
+rhos: [0.90, 0.95]
+weighting: stratified
+feature_groups: [beh_, cost_, txt_, task_]  # pinned: config of run 2026-11-23_gate (before EK7 revision)
+heads:
+  success: true
+  stack: true
+  cost: H2
+  extra_cost: []
+  baselines: []
+stack_oof_splits: 5
+rules: [a, b, ocost, ooutcome, budget_step, budget_token]
+pairs: [[ocost, b], [b, a]]
+n_boot: 1000
+save_models: true
+diagnostics: true
+gate:
+  # EK12, on P2 at rho = 0.90, in token percentage points
+  proceed_pp: 3.0
+  discuss_pp: 2.0

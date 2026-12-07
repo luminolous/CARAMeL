@@ -1,0 +1,19 @@
+# Detektor penyimpangan rule-based (README §10.10.1), dipakai oleh src/deviation.py.
+# NILAI SEMENTARA (task 07): belum divalidasi. Precision tiap aturan diukur di E8 dengan 100-150 trajektori gagal
+# yang dianotasi manual; kalau precision rendah, definisi dan parameter direvisi sebelum analisis E8.
+# Semua aturan hanya membaca kolom steps.parquet yang tersedia saat runtime (step <= k), jadi aman sebagai fitur.
+
+loop:
+  # aksi dengan args_hash sama muncul >= n kali dalam window w step terakhir (termasuk step sekarang).
+  # args_hash null (step tanpa command, mis. FormatError) tidak dihitung.
+  n: 3
+  w: 10
+
+error_streak:
+  # >= n step berturut-turut dengan obs_status = error
+  n: 3
+
+no_progress:
+  # >= n step berturut-turut tanpa aksi tulis (is_write = false). README juga menyebut "file/resource baru yang
+  # disentuh"; itu belum diukur di D0 karena butuh parsing path dari command.
+  n: 10

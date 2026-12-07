@@ -1,0 +1,38 @@
+# X2 (task 04): Remaining-Cost Head quality and decision impact (EK7 revised, EK13 revised, EK17).
+# p and p_stack (for rule (d)) are reused from the gate rerun with the same beh_ + cost_ features (task 04:
+# "pakai ulang SuccessHead dari gerbang E0 kalau fiturnya sama"). p_stack there was stacked on H2.
+experiment: x2_cost_head
+schemes: [P1, P2]
+k_min: 3
+rhos: [0.90, 0.95]
+weighting: stratified
+gate_run: x0_gate/2026-11-23_gate_behcost
+heads:
+  - {name: H1, variant: H1, groups: [beh_, cost_]}
+  - {name: H2, variant: H2, groups: [beh_, cost_]}
+  - {name: H3, variant: H3, groups: [beh_, cost_]}
+  - {name: H4, variant: H4, groups: [beh_, cost_]}
+  - {name: B1, variant: B1, groups: []}
+  - {name: B2, variant: B2, groups: []}
+  - {name: B3, variant: B3, groups: [cost_]}
+  - {name: H2_task, variant: H2, groups: [beh_, cost_, task_]}
+  - {name: H3_task, variant: H3, groups: [beh_, cost_, task_]}
+# cost-only scales: co = ĉ >= θ, cr = ĉ / c_k >= θ, cn = ĉ / tokens_in(step 1) >= θ; oracle = same on C_tok
+scales: [co, cr, cn]
+value_rule: d
+baselines: [budget_token, budget_step]
+internal_val:
+  schemes: [P2]
+  frac: 0.2          # of the fold's train instance_ids (EK13)
+select:              # EK13 revised (DIKONFIRMASI 2026-11-23)
+  scale: co
+  rho: 0.90
+  min_agent_recall: 0.85
+  tie_pp: 0.1        # savings within 0.1 pp count as a tie -> smaller validation MAE wins
+text:
+  n_features: 262144
+  n_components: 32
+  max_fit_rows: 50000
+n_boot: 1000
+save_models: false
+diagnostics: false

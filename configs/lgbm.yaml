@@ -1,0 +1,22 @@
+# LightGBM hyperparameters (EK10, USULAN). Fixed for every fold; no per-fold tuning.
+# Task 02 allows one small adjustment, measured on 2 P1 folds only; the outcome is recorded below.
+num_leaves: 63
+learning_rate: 0.05
+min_child_samples: 100
+feature_fraction: 0.8
+bagging_fraction: 0.8
+bagging_freq: 1
+n_estimators: 2000          # maximum boosting rounds
+early_stopping_rounds: 100
+val_frac: 0.10              # internal validation: 10% of train instance_ids (EK10)
+tweedie_variance_power: 1.5 # H1
+num_threads: 15             # cores - 1
+# Adjustment log (task 02, 2026-11-15): the one allowed EK10 adjustment, chosen on internal validation (unseen
+# train tasks) of folds P1:gpt-5-mini and P1:claude-4-5-sonnet-high (scripts/tune_success_head.py). With the
+# defaults the Success Head early-stopped after 7-14 rounds (val AUROC 0.61 / 0.57); with the overrides below it
+# ran 45-61 rounds (val AUROC 0.65 / 0.64). Applied to Success Heads only (main, stacked, baselines); cost heads
+# keep the defaults (not tested, they did not stop early: 156-253 rounds). Frozen from here on.
+success_overrides:
+  num_leaves: 15
+  min_child_samples: 2000
+  feature_fraction: 0.5

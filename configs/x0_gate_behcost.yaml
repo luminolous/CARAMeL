@@ -1,0 +1,23 @@
+# Gate E0, rerun after EK7 revision (2026-11-23): main heads on beh_ + cost_ only. Same LightGBM params
+# (configs/lgbm.yaml, copied into config.yaml). Adds O-cost-only and the Δ2 / (b) - budget token comparisons.
+experiment: x0_gate
+schemes: [P1, P2]
+k_min: 3
+rhos: [0.90, 0.95]
+weighting: stratified
+feature_groups: [beh_, cost_]
+heads:
+  success: true
+  stack: true
+  cost: H2
+  extra_cost: []
+  baselines: []
+stack_oof_splits: 5
+rules: [a, b, ocost, ocost_only, ooutcome, budget_step, budget_token]
+pairs: [[ocost, b], [ocost, ocost_only], [b, budget_token], [b, a]]
+n_boot: 1000
+save_models: true
+diagnostics: true
+gate:
+  proceed_pp: 3.0
+  discuss_pp: 2.0

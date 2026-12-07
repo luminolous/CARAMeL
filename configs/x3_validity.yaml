@@ -1,0 +1,27 @@
+# X3 (task 06): validity and robustness. Ablations per EK18 (DIKONFIRMASI 2026-11-24); R conditions reuse X1 predictions.
+experiment: x3_validity
+schemes: [P1, P2]
+rhos: [0.90, 0.95]
+k_min: 3
+weighting: stratified
+x1_run: x1_main/2026-11-24_x1
+n_boot: 1000
+text:
+  n_features: 262144
+  n_components: 32
+  max_fit_rows: 50000
+stack_oof_splits: 5
+model_conditions:        # full X1 pipeline (p, H3, p' stacked on H3) on these feature groups
+  A1: {feature_groups: [beh_]}
+  A2: {feature_groups: [cost_]}
+  A3: {feature_groups: [beh_, cost_, txt_]}
+  A4: {feature_groups: [beh_, cost_, task_]}
+shortcut_condition:      # S1-S3 in one pass: one success head each, threshold rule (a) on its probability
+  name: S
+  baselines: [task_identity, len_cost, model_identity]
+rule_conditions:
+  R1: {k_min: 5}
+  R2: {weighting: pooled}
+  R3: {unit: usd}                 # ĉ token -> USD with the run's own blended price so far: c_usd_k / c_tok_k
+  R4: {unit: usd_nocache}
+  R5: {drop_leak_candidates: true}
