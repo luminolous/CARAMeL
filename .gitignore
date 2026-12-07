@@ -221,3 +221,33 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- CARAMeL ----
+# environment, cache, data D0, model per fold
+.venv/
+data/processed/
+artifacts/
+
+# file instruksi agent
+.agents/
+CLAUDE.md
+
+# laporan pribadi
+PROGRESS.md
+results/PROGRESS_*
+
+# prediksi besar (bisa dibangun ulang)
+results/**/preds/
+results/**/preds_val/
+results/**/val_outcomes.parquet
+
+# uji coba, smoke run, arsip anotasi (EK19)
+results/dev/
+results/**/*_smoke*/
+results/x4_deviation/2026-12-01_x4a/
+annotation/
+experiments/dev_trial.py
+experiments/x4_annotation.py
+
+# log eksperimen tetap di-commit (template di atas mengabaikan *.log)
+!results/*.log
