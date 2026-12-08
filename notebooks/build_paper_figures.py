@@ -154,7 +154,8 @@ for _, r in p2.iterrows():
     for lab, mk in (("(d)", "o"), ("cost-only", "s")):
         y = float(r[f"{lab} Sav@0.90"].split()[0])
         ax.scatter(x, y, marker=mk, color=COLOR["d"] if lab == "(d)" else COLOR["cost_only"], s=28)
-    ax.annotate(r["head"], (x, float(r["(d) Sav@0.90"].split()[0])), fontsize=7, xytext=(3, 3), textcoords="offset points")
+    off = {"H1": (-14, 3), "H2": (2, -10), "H4": (5, -4), "H3_task": (4, 3)}.get(r["head"], (3, 3))
+    ax.annotate(r["head"], (x, float(r["(d) Sav@0.90"].split()[0])), fontsize=7, xytext=off, textcoords="offset points")
 ax.scatter([], [], marker="o", color=COLOR["d"], label=RULE["d"])
 ax.scatter([], [], marker="s", color=COLOR["cost_only"], label="cost-only ĉ ≥ θ")
 ax.set_xlabel("MAE of ĉ (M tokens), P2 test")
@@ -253,6 +254,27 @@ st = pd.read_csv(SRC["X4"] / "stats_tests.csv").query("scheme == 'P2' and rho ==
 save(st[["measure", "n_only_d", "n_only_b", "median_only_d", "median_only_b", "rank_biserial", "p", "p_holm"]].round(4),
      "table4c_tests_only_d_vs_only_b")
 t4b"""),
+    md("## Figure 3: where each rule stops (X4, P2, ρ* = 0.90)\n\n"
+       "ECDF of the stop position k / T over stopped runs, calibrated thresholds ((i)). Left: failed runs. "
+       "Right: successful runs that the rule also stopped."),
+    code("""o3 = pd.read_parquet(SRC["X4"] / "run_measures.parquet",
+                     columns=["scheme", "rho", "config", "group", "stop_frac", "n_edits_pre"])
+o3 = o3[(o3.scheme == "P2") & np.isclose(o3.rho, 0.90)]
+fig, axes = plt.subplots(1, 2, figsize=(7.2, 3.0), sharey=True)
+for ax, grp, title in zip(axes, ("fail_stopped", "succ_stopped"), ("failed runs, stopped", "successful runs, stopped")):
+    for r in ("d", "cost_only", "b", "budget_token"):
+        v = np.sort(o3[(o3.config == r) & (o3.group == grp)].stop_frac.to_numpy())
+        ax.step(v, np.arange(1, len(v) + 1) / len(v), where="post", color=COLOR[r],
+                lw=2.0 if r in ("b", "d") else 1.2, label=f"{RULE[r]} (n = {len(v)})")
+    ax.set_xlim(0, 1)
+    ax.set_xlabel("stop position k / T")
+    ax.set_title(title)
+    ax.legend(fontsize=7, frameon=False, loc="lower right")
+axes[0].set_ylabel("fraction of stopped runs")
+fig.tight_layout()
+fig.savefig(OUT / "figure3_stop_position_P2.png", dpi=200)
+plt.close(fig)
+o3[o3.stop_frac.notna()].groupby(["config", "group"]).stop_frac.median().round(2)"""),
     md("## Daftar file keluaran"),
     code("""sorted(p.name for p in OUT.iterdir())"""),
 ]
