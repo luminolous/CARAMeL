@@ -1,5 +1,30 @@
 <div align="center">
 
+<h1>CARAMeL</h1>
+
+<p><b>Cost-Aware Early Stopping for Runtime Monitoring of LLM Agents</b></p>
+
+<p>A black-box monitor reads each step of a coding agent's run, predicts the chance of success p and the tokens still to come ĉ, and stops the run when p'/ĉ falls below a calibrated threshold. We test it on 6,000 SWE-bench Verified runs of 12 agents. The monitor never sees the test agent in training.</p>
+
+<p>
+<img alt="Python 3.12" src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white">
+<img alt="LightGBM 4.7" src="https://img.shields.io/badge/LightGBM-4.7-9ACD32">
+<img alt="pandas 3.1" src="https://img.shields.io/badge/pandas-3.1-150458?logo=pandas&logoColor=white">
+<img alt="scikit-learn 1.9" src="https://img.shields.io/badge/scikit--learn-1.9-F7931E?logo=scikitlearn&logoColor=white">
+<img alt="pytest 92 passed" src="https://img.shields.io/badge/pytest-92%20passed-4C9A2A">
+</p>
+
+<p>
+<a href="#the-method"><b>Method</b></a> ·
+<a href="#results"><b>Results</b></a> ·
+<a href="#which-runs-get-stopped"><b>Stopped runs</b></a> ·
+<a href="#reproducing"><b>Reproducing</b></a> ·
+<a href="#limitations"><b>Limitations</b></a> ·
+<a href="https://github.com/luminolous/CARAMeL/issues"><b>Report an issue</b></a>
+</p>
+
+</div>
+
 <hr>
 
 <p align="center">
